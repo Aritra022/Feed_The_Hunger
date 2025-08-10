@@ -98,7 +98,7 @@ public class User_Registration extends AppCompatActivity {
     private void registerUser(String fullName, String email, String password, String location, String userType) {
         progressDialog.show();
 
-        String url = "http://192.168.29.195:3000/user/registeruser"; // replace with your actual endpoint
+        String url = "http://192.168.31.170:3000/user/registeruser"; // replace with your actual endpoint
 
         StringRequest stringRequest = new StringRequest(Request.Method.POST, url,
                 response -> {

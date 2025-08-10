@@ -79,7 +79,7 @@ public class User_Login extends AppCompatActivity {
     private void loginUser(String email, String password) {
         progressDialog.show();
 
-        String url = "http://192.168.29.195:3000/user/login";  // ✅ Use lowercase "user"
+        String url = "http://192.168.31.170:3000/user/login";  // ✅ Use lowercase "user"
 
         StringRequest stringRequest = new StringRequest(Request.Method.POST, url,
                 response -> {
